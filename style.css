@@ -1,0 +1,64 @@
+body{
+    background-color:rgb(195, 228, 241);
+}
+header{
+    text-align: center;
+    padding-top: 19px;
+    font-size:20px;
+    box-shadow: 0px 0px 20px;
+}
+a{
+ color: black;
+ padding: 20px;
+}
+.boite{
+    width: 330px;
+    background-color:skyblue;
+    border-radius: 25px;
+}
+.css-image{
+    padding-top: 10px;
+    width: 300px;
+    height: 250px;
+    border-radius: 25px;
+}
+.produit{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    gap: 100px;
+    padding-left: 90px;
+}
+.button-telecharger{
+    width: 200px;
+    font-size: 17px;
+    border-radius: 25px;
+    border: solid  gray 1px ;
+}
+.btt{
+    width: 150px;
+    height: 30px;
+    padding: 2px;
+    margin: 10px;
+    font-weight: bold;
+    border-radius: 28px;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+.input{
+    width: 400px;
+    height: 34px;
+    padding: 9px;
+    margin: 8px;
+    border-radius: 28px;
+    border: solid gray 1px;
+}
+.reche{
+    padding: 10px;
+    background-color: rgb(48, 184, 48);
+    color: white;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
